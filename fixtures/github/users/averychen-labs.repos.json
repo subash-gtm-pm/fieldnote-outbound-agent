@@ -1,0 +1,20 @@
+[
+  {
+    "name": "tracewindow",
+    "full_name": "averychen-labs/tracewindow",
+    "description": "Tail-sampling control plane for OpenTelemetry collectors.",
+    "html_url": "https://fixtures.fieldnote.invalid/github/averychen-labs/tracewindow",
+    "pushed_at": "2026-10-02T15:04:00Z",
+    "stargazers_count": 0,
+    "fork": false
+  },
+  {
+    "name": "shiftnote",
+    "full_name": "averychen-labs/shiftnote",
+    "description": "Shift notes for fictional on-call reviews.",
+    "html_url": "https://fixtures.fieldnote.invalid/github/averychen-labs/shiftnote",
+    "pushed_at": "2026-08-14T09:00:00Z",
+    "stargazers_count": 0,
+    "fork": false
+  }
+]

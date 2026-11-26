@@ -1,0 +1,20 @@
+{
+  "person_match": {
+    "person": {
+      "name": "Remy Cho",
+      "title": "Backend Engineer",
+      "organization": {
+        "name": "Lowroom",
+        "industry": "Payments"
+      }
+    }
+  },
+  "organization_enrich": {
+    "organization": {
+      "name": "Lowroom",
+      "industry": "Payments",
+      "estimated_num_employees": 25,
+      "primary_domain": "lowroom.example"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+prospect_id,full_name,email,title,company,company_domain,github_login,podcast_rss_urls,youtube_video_ids,synthetic,consent_basis
+avery-chen,Avery Chen,avery.chen@example.com,Staff Engineer,Northwind Platform,northwind-platform.example,averychen-labs,https://fixtures.fieldnote.invalid/feeds/ship-notes.xml,,true,fictional_fixture
+priya-nair,Priya Nair,priya.nair@example.com,Engineering Manager,Paperkite,paperkite.example,priyanair-dev,,,true,fictional_fixture
+sam-okonkwo,Sam Okonkwo,sam.okonkwo@example.com,Developer Advocate,Kiln Audio,kiln-audio.example,samokonkwo-dev,,samok0talk1,true,fictional_fixture
+remy-cho,Remy Cho,remy.cho@example.com,Backend Engineer,Lowroom,lowroom.example,,,,true,fictional_fixture
+jordan-hale,Jordan Hale,jordan.hale@example.com,VP Sales,Hale Commercial,hale-commercial.example,,,,true,fictional_fixture
+casey-liu,Casey Liu,casey.liu@example.com,Support Lead,Liu Logistics,liu-logistics.example,,https://fixtures.fieldnote.invalid/feeds/casey-show.xml,,true,fictional_fixture

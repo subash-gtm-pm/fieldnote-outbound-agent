@@ -1,0 +1,13 @@
+[
+  {
+    "sha": "fixturetypo04",
+    "html_url": "https://fixtures.fieldnote.invalid/github/remycho-dev/quiet-retries/commit/fixturetypo04",
+    "commit": {
+      "message": "fix typo",
+      "author": {
+        "name": "Remy Cho",
+        "date": "2026-06-03T11:00:00Z"
+      }
+    }
+  }
+]

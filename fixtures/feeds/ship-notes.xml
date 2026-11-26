@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>Ship Notes</title>
+    <link>https://fixtures.fieldnote.invalid/podcasts/ship-notes</link>
+    <description>Fictional podcast fixture for Fieldnote. Not a real show.</description>
+    <item>
+      <title>Avery Chen on throwing traces away</title>
+      <link>https://fixtures.fieldnote.invalid/podcasts/ship-notes/42</link>
+      <description>Fictional episode. Guest Avery Chen talks about tail sampling and incident review.</description>
+      <podcast:transcript url="https://fixtures.fieldnote.invalid/transcripts/ship-notes-42.txt" type="text/plain"/>
+    </item>
+    <item>
+      <title>Someone else on budgets</title>
+      <link>https://fixtures.fieldnote.invalid/podcasts/ship-notes/41</link>
+      <description>CANARY_OTHER_EPISODE_DO_NOT_CITE. This episode does not include Avery Chen.</description>
+    </item>
+  </channel>
+</rss>

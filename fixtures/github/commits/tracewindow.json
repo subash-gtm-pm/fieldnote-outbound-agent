@@ -1,0 +1,24 @@
+[
+  {
+    "sha": "fixtureabc123",
+    "html_url": "https://fixtures.fieldnote.invalid/github/averychen-labs/tracewindow/commit/fixtureabc123",
+    "commit": {
+      "message": "Document why head sampling hid the bad deploy: the exemplar for the checkout error was never stored.",
+      "author": {
+        "name": "Avery Chen",
+        "date": "2026-09-18T11:00:00Z"
+      }
+    }
+  },
+  {
+    "sha": "fixturetypo01",
+    "html_url": "https://fixtures.fieldnote.invalid/github/averychen-labs/tracewindow/commit/fixturetypo01",
+    "commit": {
+      "message": "fix typo",
+      "author": {
+        "name": "Avery Chen",
+        "date": "2026-09-19T11:00:00Z"
+      }
+    }
+  }
+]

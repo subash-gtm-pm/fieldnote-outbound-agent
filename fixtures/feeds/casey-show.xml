@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>Closed Frequency</title>
+    <link>https://fixtures.fieldnote.invalid/podcasts/closed-frequency</link>
+    <description>Fictional podcast fixture. Not a real show.</description>
+    <item>
+      <title>Casey Liu, briefly</title>
+      <link>https://fixtures.fieldnote.invalid/podcasts/closed-frequency/1</link>
+      <description>Guest: Casey Liu.</description>
+      <podcast:transcript url="https://fixtures.fieldnote.invalid/private-transcript/casey.txt" type="text/plain"/>
+    </item>
+  </channel>
+</rss>

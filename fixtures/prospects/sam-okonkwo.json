@@ -1,0 +1,15 @@
+{
+  "prospect_id": "sam-okonkwo",
+  "full_name": "Sam Okonkwo",
+  "email": "sam.okonkwo@example.com",
+  "title": "Developer Advocate",
+  "company": "Kiln Audio",
+  "company_domain": "kiln-audio.example",
+  "github_login": "samokonkwo-dev",
+  "podcast_rss_urls": [],
+  "youtube_video_ids": [
+    "samok0talk1"
+  ],
+  "synthetic": true,
+  "consent_basis": "fictional_fixture"
+}

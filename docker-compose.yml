@@ -1,0 +1,39 @@
+services:
+  api:
+    build: .
+    command: ["python", "-m", "fieldnote", "serve", "--host", "0.0.0.0", "--port", "8741"]
+    ports:
+      - "8741:8741"
+    environment:
+      FIELDNOTE_DATA_MODE: mock
+      FIELDNOTE_LLM_PROVIDER: mock
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8741/health')",
+        ]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+  ui:
+    build: .
+    command:
+      [
+        "streamlit",
+        "run",
+        "ui/streamlit_app.py",
+        "--server.port",
+        "8742",
+        "--server.address",
+        "0.0.0.0",
+        "--server.headless",
+        "true",
+      ]
+    ports:
+      - "8742:8742"
+    environment:
+      FIELDNOTE_DATA_MODE: mock
+      FIELDNOTE_LLM_PROVIDER: mock

@@ -1,0 +1,4 @@
+{
+  "html_url": "https://fixtures.fieldnote.invalid/github/averychen-labs/tracewindow#readme",
+  "content_text": "# tracewindow\n\nFictional fixture repository. Not a real project.\n\ntracewindow keeps the one trace that explains the incident and drops the rest. It is a tail-sampling policy server for OpenTelemetry collectors. Operators write a small rule, the collector applies it at the tail, and the warehouse stops filling up with healthy traffic.\n"
+}

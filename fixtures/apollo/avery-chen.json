@@ -1,0 +1,22 @@
+{
+  "person_match": {
+    "person": {
+      "name": "Avery Chen",
+      "title": "Staff Engineer",
+      "organization": {
+        "name": "Northwind Platform",
+        "industry": "Developer tools"
+      },
+      "email": "should-be-stripped@example.com",
+      "phone": "+1-555-0100"
+    }
+  },
+  "organization_enrich": {
+    "organization": {
+      "name": "Northwind Platform",
+      "industry": "Developer tools",
+      "estimated_num_employees": 240,
+      "primary_domain": "northwind-platform.example"
+    }
+  }
+}

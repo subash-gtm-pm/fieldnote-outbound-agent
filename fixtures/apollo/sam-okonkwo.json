@@ -1,0 +1,20 @@
+{
+  "person_match": {
+    "person": {
+      "name": "Sam Okonkwo",
+      "title": "Developer Advocate",
+      "organization": {
+        "name": "Kiln Audio",
+        "industry": "Developer education"
+      }
+    }
+  },
+  "organization_enrich": {
+    "organization": {
+      "name": "Kiln Audio",
+      "industry": "Developer education",
+      "estimated_num_employees": 40,
+      "primary_domain": "kiln-audio.example"
+    }
+  }
+}

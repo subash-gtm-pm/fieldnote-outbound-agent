@@ -1,0 +1,15 @@
+{
+  "prospect_id": "casey-liu",
+  "full_name": "Casey Liu",
+  "email": "casey.liu@example.com",
+  "title": "Support Lead",
+  "company": "Liu Logistics",
+  "company_domain": "liu-logistics.example",
+  "github_login": null,
+  "podcast_rss_urls": [
+    "https://fixtures.fieldnote.invalid/feeds/casey-show.xml"
+  ],
+  "youtube_video_ids": [],
+  "synthetic": true,
+  "consent_basis": "fictional_fixture"
+}

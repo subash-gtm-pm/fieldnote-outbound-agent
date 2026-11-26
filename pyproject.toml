@@ -1,0 +1,66 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fieldnote"
+version = "0.1.0"
+description = "Source-cited research briefs and cold emails from public GitHub activity and public talks."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+authors = [{ name = "Subash S" }]
+keywords = ["outbound", "gtm", "research", "citations", "clay", "apollo"]
+classifiers = [
+  "Programming Language :: Python :: 3.12",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dependencies = [
+  "fastapi>=0.115",
+  "httpx>=0.27",
+  "pydantic>=2.9",
+  "pydantic-settings>=2.6",
+  "uvicorn>=0.32",
+]
+
+[project.optional-dependencies]
+ui = ["streamlit>=1.40"]
+dev = ["pytest>=8.3", "ruff>=0.8"]
+
+[project.scripts]
+fieldnote = "fieldnote.cli:main"
+
+[project.urls]
+Documentation = "https://example.com/fieldnote/docs"
+Source = "https://example.com/fieldnote"
+
+[tool.hatch.build.targets.wheel]
+only-packages = true
+
+[tool.hatch.build.targets.wheel.sources]
+"src" = ""
+
+[tool.hatch.build.targets.sdist]
+include = ["src/fieldnote", "fixtures", "examples", "ui", "README.md", "LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 140
+target-version = "py312"
+src = ["src", "tests", "ui"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["fieldnote"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["B011"]
+"ui/streamlit_app.py" = ["E402"]

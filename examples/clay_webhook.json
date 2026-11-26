@@ -1,0 +1,15 @@
+{
+  "id": "clay-webhook-fixture-avery",
+  "data": {
+    "Prospect ID": "avery-chen",
+    "Full Name": "Avery Chen",
+    "Email": "avery.chen@example.com",
+    "Title": "Staff Engineer",
+    "Company": "Northwind Platform",
+    "Domain": "northwind-platform.example",
+    "GitHub": "averychen-labs",
+    "Podcast RSS": "https://fixtures.fieldnote.invalid/feeds/ship-notes.xml",
+    "synthetic": true,
+    "consent_basis": "fictional_fixture"
+  }
+}

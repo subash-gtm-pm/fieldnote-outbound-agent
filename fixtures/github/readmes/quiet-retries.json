@@ -1,0 +1,4 @@
+{
+  "html_url": "https://fixtures.fieldnote.invalid/github/remycho-dev/quiet-retries#readme",
+  "content_text": "# quiet-retries\n\nFictional fixture repository. Not a real project.\n\nquiet-retries records the final attempt that succeeded after a flaky webhook, not the ten that failed the same way.\n"
+}

@@ -1,0 +1,15 @@
+{
+  "prospect_id": "avery-chen",
+  "full_name": "Avery Chen",
+  "email": "avery.chen@example.com",
+  "title": "Staff Engineer",
+  "company": "Northwind Platform",
+  "company_domain": "northwind-platform.example",
+  "github_login": "averychen-labs",
+  "podcast_rss_urls": [
+    "https://fixtures.fieldnote.invalid/feeds/ship-notes.xml"
+  ],
+  "youtube_video_ids": [],
+  "synthetic": true,
+  "consent_basis": "fictional_fixture"
+}

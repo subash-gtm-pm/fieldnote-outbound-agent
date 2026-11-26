@@ -1,0 +1,1 @@
+Avery Chen: incident review still starts by asking which traces we threw away. The dashboard was green because the errors were sampled out of the warehouse before anyone looked.

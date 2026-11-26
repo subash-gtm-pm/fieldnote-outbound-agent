@@ -1,0 +1,13 @@
+{
+  "prospect_id": "priya-nair",
+  "full_name": "Priya Nair",
+  "email": "priya.nair@example.com",
+  "title": "Engineering Manager",
+  "company": "Paperkite",
+  "company_domain": "paperkite.example",
+  "github_login": "priyanair-dev",
+  "podcast_rss_urls": [],
+  "youtube_video_ids": [],
+  "synthetic": true,
+  "consent_basis": "fictional_fixture"
+}

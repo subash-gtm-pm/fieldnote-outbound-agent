@@ -1,0 +1,7 @@
+{
+  "record_id": "clay-fixture-overlay",
+  "fields": {
+    "github_login": "overlay-login",
+    "Podcast RSS": "https://fixtures.fieldnote.invalid/feeds/ship-notes.xml"
+  }
+}

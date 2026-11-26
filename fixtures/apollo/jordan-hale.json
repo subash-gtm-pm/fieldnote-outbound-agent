@@ -1,0 +1,20 @@
+{
+  "person_match": {
+    "person": {
+      "name": "Jordan Hale",
+      "title": "VP Sales",
+      "organization": {
+        "name": "Hale Commercial",
+        "industry": "Wholesale"
+      }
+    }
+  },
+  "organization_enrich": {
+    "organization": {
+      "name": "Hale Commercial",
+      "industry": "Wholesale",
+      "estimated_num_employees": 500,
+      "primary_domain": "hale-commercial.example"
+    }
+  }
+}

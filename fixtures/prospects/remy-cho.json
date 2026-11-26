@@ -1,0 +1,13 @@
+{
+  "prospect_id": "remy-cho",
+  "full_name": "Remy Cho",
+  "email": "remy.cho@example.com",
+  "title": "Backend Engineer",
+  "company": "Lowroom",
+  "company_domain": "lowroom.example",
+  "github_login": null,
+  "podcast_rss_urls": [],
+  "youtube_video_ids": [],
+  "synthetic": true,
+  "consent_basis": "fictional_fixture"
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "sha": "fixtureledger1",
+    "html_url": "https://fixtures.fieldnote.invalid/github/priyanair-dev/ledger-replay/commit/fixtureledger1",
+    "commit": {
+      "message": "Reject partial batches that skip the tax line before they reach the invoice writer.",
+      "author": {
+        "name": "Priya Nair",
+        "date": "2026-09-02T11:00:00Z"
+      }
+    }
+  }
+]

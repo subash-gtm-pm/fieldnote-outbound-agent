@@ -1,0 +1,13 @@
+{
+  "prospect_id": "jordan-hale",
+  "full_name": "Jordan Hale",
+  "email": "jordan.hale@example.com",
+  "title": "VP Sales",
+  "company": "Hale Commercial",
+  "company_domain": "hale-commercial.example",
+  "github_login": null,
+  "podcast_rss_urls": [],
+  "youtube_video_ids": [],
+  "synthetic": true,
+  "consent_basis": "fictional_fixture"
+}

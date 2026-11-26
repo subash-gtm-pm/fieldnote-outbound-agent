@@ -1,0 +1,25 @@
+name: Feature
+description: A change that would make Fieldnote more useful
+title: "[feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The job to be done
+      description: Which user, and what they cannot do today.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+    validations:
+      required: true
+  - type: textarea
+    id: compliance
+    attributes:
+      label: Data and compliance notes
+      description: Public source, official API, fixture-only, or something else. Real personal data does not belong in this form.
+    validations:
+      required: true

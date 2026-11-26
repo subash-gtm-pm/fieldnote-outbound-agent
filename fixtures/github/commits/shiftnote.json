@@ -1,0 +1,13 @@
+[
+  {
+    "sha": "fixturetypo02",
+    "html_url": "https://fixtures.fieldnote.invalid/github/averychen-labs/shiftnote/commit/fixturetypo02",
+    "commit": {
+      "message": "fix typo",
+      "author": {
+        "name": "Avery Chen",
+        "date": "2026-08-15T11:00:00Z"
+      }
+    }
+  }
+]
