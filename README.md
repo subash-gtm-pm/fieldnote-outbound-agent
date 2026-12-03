@@ -1,7 +1,7 @@
 # Fieldnote
 
 [![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB)](https://www.python.org/)
-[![CI](https://img.shields.io/badge/CI-offline%20pytest%20%2B%20eval%20gate-2E7D32)](.github/workflows/ci.yml)
+[![CI](https://github.com/subash-gtm-pm/fieldnote-outbound-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/subash-gtm-pm/fieldnote-outbound-agent/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-555555)](LICENSE)
 [![Default mode](https://img.shields.io/badge/default%20mode-offline%20fixtures-8D6E63)](.env.example)
 
